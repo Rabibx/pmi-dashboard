@@ -1,27 +1,27 @@
 {
-  "pm_price": 188.62,
+  "pm_price": 188.61,
   "pm_chg_pct": 0.0,
   "pm_chg_abs": 0.0,
-  "pm_open": 188.62,
+  "pm_open": 188.61,
   "pm_high": 189.53,
   "pm_low": 187.42,
-  "pm_volume": "1.5M",
-  "pm_prev_close": 188.62,
-  "eurusd": 1.0868,
-  "usdeur": 0.9201,
-  "pm_week_chg": 4.94,
-  "pm_month_chg": -6.39,
+  "pm_volume": "3.4M",
+  "pm_prev_close": 188.61,
+  "eurusd": 1.0867,
+  "usdeur": 0.9202,
+  "pm_week_chg": 4.93,
+  "pm_month_chg": -6.4,
   "pm_ytd_chg": 3.48,
-  "pm_1y_chg": 27.61,
+  "pm_1y_chg": 27.6,
   "market_status": "closed",
-  "sp500_chg": 0.54,
-  "updated_at": "2026-12-08T20:13:44.179360+00:00",
-  "updated_paris": "08/12/2026 a 22:13",
+  "sp500_chg": 0.48,
+  "updated_at": "2026-12-09T05:30:02.430500+00:00",
+  "updated_paris": "09/12/2026 a 07:30",
   "is_fallback": false,
   "technicals": {
     "sma50": 195.47,
     "sma200": 183.57,
-    "rsi14": 46.76,
+    "rsi14": 46.74,
     "macd": {
       "hist": [
         -1.161,
@@ -55,7 +55,7 @@
         188.05,
         190.62,
         188.94,
-        188.62
+        188.61
       ],
       "dates": [
         "02/12",
@@ -67,7 +67,7 @@
       "min": 185.55,
       "max": 190.62,
       "start": 185.55,
-      "end": 188.62,
+      "end": 188.61,
       "chg_pct": 1.65
     },
     "1m": {
@@ -93,7 +93,7 @@
         188.05,
         190.62,
         188.94,
-        188.62
+        188.61
       ],
       "dates": [
         "06/11",
@@ -122,7 +122,7 @@
       "min": 179.74,
       "max": 198.96,
       "start": 197.88,
-      "end": 188.62,
+      "end": 188.61,
       "chg_pct": -4.68
     },
     "3m": {
@@ -192,7 +192,7 @@
         188.05,
         190.62,
         188.94,
-        188.62
+        188.61
       ],
       "dates": [
         "04/09",
@@ -265,8 +265,8 @@
       "min": 179.74,
       "max": 211.28,
       "start": 182.53,
-      "end": 188.62,
-      "chg_pct": 3.34
+      "end": 188.61,
+      "chg_pct": 3.33
     },
     "6m": {
       "closes": [
@@ -399,7 +399,7 @@
         188.05,
         190.62,
         188.94,
-        188.62
+        188.61
       ],
       "dates": [
         "04/06",
@@ -536,8 +536,8 @@
       "min": 173.17,
       "max": 211.28,
       "start": 174.99,
-      "end": 188.62,
-      "chg_pct": 7.79
+      "end": 188.61,
+      "chg_pct": 7.78
     },
     "1y": {
       "closes": [
@@ -792,7 +792,7 @@
         188.05,
         190.62,
         188.94,
-        188.62
+        188.61
       ],
       "dates": [
         "08/12",
@@ -1051,14 +1051,14 @@
       "min": 148.29,
       "max": 211.28,
       "start": 148.29,
-      "end": 188.62,
-      "chg_pct": 27.2
+      "end": 188.61,
+      "chg_pct": 27.19
     }
   },
   "competitors": {
     "MO": {
       "name": "Altria Group",
-      "price": 79.12,
+      "price": 78.95,
       "chg_pct": 0.0,
       "per": null,
       "rendement": null,
@@ -1066,7 +1066,7 @@
     },
     "BTI": {
       "name": "British Am. Tobacco",
-      "price": 60.08,
+      "price": 60.1,
       "chg_pct": 0.0,
       "per": null,
       "rendement": null,
@@ -1074,7 +1074,7 @@
     },
     "2914.T": {
       "name": "Japan Tobacco",
-      "price": 6052.0,
+      "price": 6115.0,
       "chg_pct": 0.0,
       "per": null,
       "rendement": null,
