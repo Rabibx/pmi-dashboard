@@ -1,27 +1,27 @@
 {
-  "pm_price": 184.0,
+  "pm_price": 183.75,
   "pm_chg_pct": 0.0,
   "pm_chg_abs": 0.0,
-  "pm_open": 184.0,
+  "pm_open": 183.75,
   "pm_high": 184.31,
-  "pm_low": 183.75,
-  "pm_volume": "0.1M",
-  "pm_prev_close": 184.0,
-  "eurusd": 1.0582,
-  "usdeur": 0.945,
-  "pm_week_chg": 0.07,
-  "pm_month_chg": 0.57,
-  "pm_ytd_chg": -5.96,
-  "pm_1y_chg": 13.62,
+  "pm_low": 183.09,
+  "pm_volume": "2.9M",
+  "pm_prev_close": 183.75,
+  "eurusd": 1.0545,
+  "usdeur": 0.9483,
+  "pm_week_chg": -0.07,
+  "pm_month_chg": 0.43,
+  "pm_ytd_chg": -6.09,
+  "pm_1y_chg": 13.46,
   "market_status": "closed",
-  "sp500_chg": -0.43,
-  "updated_at": "2026-12-31T15:11:59.792511+00:00",
-  "updated_paris": "31/12/2026 a 17:11",
+  "sp500_chg": -0.9,
+  "updated_at": "2026-12-31T21:47:55.306039+00:00",
+  "updated_paris": "31/12/2026 a 23:47",
   "is_fallback": false,
   "technicals": {
     "sma50": 190.91,
     "sma200": 183.97,
-    "rsi14": 47.2,
+    "rsi14": 46.73,
     "macd": {
       "hist": [
         0.216,
@@ -45,7 +45,7 @@
       "last_value": -0.042
     },
     "sma50_signal": "below",
-    "sma200_signal": "above",
+    "sma200_signal": "below",
     "rsi_zone": "neutre"
   },
   "chart_data": {
@@ -55,7 +55,7 @@
         185.7,
         185.67,
         184.48,
-        184.01
+        183.75
       ],
       "dates": [
         "24/12",
@@ -64,11 +64,11 @@
         "30/12",
         "31/12"
       ],
-      "min": 184.01,
+      "min": 183.75,
       "max": 185.7,
       "start": 184.37,
-      "end": 184.01,
-      "chg_pct": -0.2
+      "end": 183.75,
+      "chg_pct": -0.34
     },
     "1m": {
       "closes": [
@@ -93,7 +93,7 @@
         185.7,
         185.67,
         184.48,
-        184.01
+        183.75
       ],
       "dates": [
         "01/12",
@@ -122,8 +122,8 @@
       "min": 177.11,
       "max": 190.62,
       "start": 179.74,
-      "end": 184.01,
-      "chg_pct": 2.37
+      "end": 183.75,
+      "chg_pct": 2.23
     },
     "3m": {
       "closes": [
@@ -192,7 +192,7 @@
         185.7,
         185.67,
         184.48,
-        184.01
+        183.75
       ],
       "dates": [
         "29/09",
@@ -265,8 +265,8 @@
       "min": 177.11,
       "max": 211.28,
       "start": 193.9,
-      "end": 184.01,
-      "chg_pct": -5.1
+      "end": 183.75,
+      "chg_pct": -5.23
     },
     "6m": {
       "closes": [
@@ -399,7 +399,7 @@
         185.7,
         185.67,
         184.48,
-        184.01
+        183.75
       ],
       "dates": [
         "29/06",
@@ -536,8 +536,8 @@
       "min": 175.95,
       "max": 211.28,
       "start": 182.87,
-      "end": 184.01,
-      "chg_pct": 0.62
+      "end": 183.75,
+      "chg_pct": 0.48
     },
     "1y": {
       "closes": [
@@ -792,7 +792,7 @@
         185.7,
         185.67,
         184.48,
-        184.01
+        183.75
       ],
       "dates": [
         "31/12",
@@ -1051,14 +1051,14 @@
       "min": 153.25,
       "max": 211.28,
       "start": 160.4,
-      "end": 184.01,
-      "chg_pct": 14.72
+      "end": 183.75,
+      "chg_pct": 14.56
     }
   },
   "competitors": {
     "MO": {
       "name": "Altria Group",
-      "price": 76.96,
+      "price": 76.61,
       "chg_pct": 0.0,
       "per": null,
       "rendement": null,
